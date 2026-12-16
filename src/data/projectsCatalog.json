@@ -1,17 +1,5 @@
 [
   {
-    "id": "mangesh_portfolio",
-    "title": "Mangesh Portfolio",
-    "repoName": "Mangesh_Portfolio",
-    "description": "Mangesh Portfolio repository on GitHub.",
-    "language": "Other",
-    "topics": [],
-    "stars": 0,
-    "updatedAt": "2026-12-16",
-    "githubUrl": "https://github.com/Mangesh19-parate/Mangesh_Portfolio",
-    "liveUrl": null
-  },
-  {
     "id": "lekhan",
     "title": "Lekhan",
     "repoName": "Lekhan",
@@ -46,18 +34,6 @@
     "updatedAt": "2026-11-04",
     "githubUrl": "https://github.com/Mangesh19-parate/Intelligent_ML_Studio",
     "liveUrl": "https://intelligent-ml-studio.antideploy.app/"
-  },
-  {
-    "id": "ai_engineering",
-    "title": "AI Engineering",
-    "repoName": "AI_Engineering",
-    "description": "8 weeks to learn ai engineering",
-    "language": "Other",
-    "topics": [],
-    "stars": 0,
-    "updatedAt": "2026-11-02",
-    "githubUrl": "https://github.com/Mangesh19-parate/AI_Engineering",
-    "liveUrl": null
   },
   {
     "id": "housing-iq-real-estate-price-prediction-insights-platform",
@@ -117,18 +93,6 @@
     "stars": 0,
     "updatedAt": "2026-07-09",
     "githubUrl": "https://github.com/Mangesh19-parate/Budget-tracker",
-    "liveUrl": null
-  },
-  {
-    "id": "portfolio-website-demo",
-    "title": "portfolio website demo",
-    "repoName": "portfolio-website-demo",
-    "description": "code related for portfolio",
-    "language": "Other",
-    "topics": [],
-    "stars": 0,
-    "updatedAt": "2026-06-03",
-    "githubUrl": "https://github.com/Mangesh19-parate/portfolio-website-demo",
     "liveUrl": null
   },
   {

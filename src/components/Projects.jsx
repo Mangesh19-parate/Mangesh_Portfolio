@@ -15,14 +15,21 @@ import initialCatalog from '../data/projectsCatalog.json';
 import { useTheme } from '../context/ThemeContext';
 
 const GITHUB_REPOS_API = 'https://api.github.com/users/Mangesh19-parate/repos?sort=updated&per_page=100';
+const EXCLUDED_REPOS = new Set([
+  'mangesh19-parate',
+  'mangesh_portfolio',
+  'ai_engineering',
+  'portfolio-website-demo',
+]);
 
 function mapGithubRepos(repos, seedList) {
   const seedById = new Map(seedList.map((item) => [item.id, item]));
   const merged = new Map(seedById);
 
   repos.forEach((r) => {
-    if (!r || r.fork || r.name === 'Mangesh19-parate') return;
+    if (!r || r.fork) return;
     const id = r.name.toLowerCase();
+    if (EXCLUDED_REPOS.has(id)) return;
     const existing = seedById.get(id);
     const title = r.name.replace(/[_-]+/g, ' ');
     merged.set(id, {

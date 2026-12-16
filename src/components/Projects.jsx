@@ -221,6 +221,8 @@ export default function Projects() {
                         src={proj.image}
                         alt={`${proj.name} visual artwork`}
                         className="proj-visual-img"
+                        width={1200}
+                        height={1600}
                         loading="lazy"
                       />
                     </div>
@@ -349,7 +351,7 @@ export default function Projects() {
               name="catalogSearch"
               type="search"
               className="catalog-search-input"
-              placeholder="Filter repositories by name, language, or keyword..."
+              placeholder="Search projects, stack, or keyword..."
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);

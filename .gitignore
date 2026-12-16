@@ -1,0 +1,7 @@
+node_modules/
+dist/
+reference-analysis/
+.DS_Store
+*.log
+.env
+.env.*

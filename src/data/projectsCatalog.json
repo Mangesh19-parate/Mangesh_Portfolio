@@ -1,5 +1,22 @@
 [
   {
+    "id": "credit-risk-assesment-using-shap",
+    "title": "Credit Risk Assessment using SHAP",
+    "repoName": "Credit-Risk-Assesment-using-SHAP",
+    "description": "End-to-end consumer credit default prediction system powered by a 5-fold sigmoid-calibrated XGBoost classifier, per-fold averaged TreeSHAP explanations, a FastAPI inference service, and an interactive underwriting workbench.",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "xgboost",
+      "shap",
+      "fastapi",
+      "credit-risk"
+    ],
+    "stars": 0,
+    "updatedAt": "2026-12-17",
+    "githubUrl": "https://github.com/Mangesh19-parate/Credit-Risk-Assesment-using-SHAP",
+    "liveUrl": "https://credit-risk-assesment-using-shap-0jrz.onrender.com/"
+  },
+  {
     "id": "lekhan",
     "title": "Lekhan",
     "repoName": "Lekhan",

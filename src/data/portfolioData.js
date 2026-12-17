@@ -12,7 +12,7 @@ export const PROFILE = {
   phone: '+91 7387785840',
   telHref: 'tel:+917387785840',
   email: 'paratemangesh19@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/mangeshparate-43310827b',
+  linkedin: 'https://www.linkedin.com/in/mangesh-parate-43310827b/',
   github: 'https://github.com/Mangesh19-parate',
   availability:
     'Seeking ML or Data Science internships and entry-level roles starting 2027, ideally on teams that care how models are evaluated before they ship.',

@@ -1,6 +1,7 @@
 import mlStudioArt from '../assets/projects/ml-studio.webp';
 import sqlAssistantArt from '../assets/projects/sql-assistant.webp';
 import lekhanArt from '../assets/projects/lekhan.webp';
+import creditRiskArt from '../assets/projects/credit-risk-shap.webp';
 
 export const PROFILE = {
   name: 'Mangesh Parate',
@@ -168,7 +169,7 @@ export const PROJECTS = [
     id: 'intelligent-ml-studio',
     name: 'Intelligent ML Studio',
     eyebrow: 'Featured · Live',
-    shortTag: 'LEAKAGE-AWARE TABULAR ML',
+    shortTag: 'Leakage-aware tabular ML',
     metrics: ['424 Backend Tests', '6 Algorithms Benchmarked', 'SHA-256 / HMAC Records'],
     description:
       'A tabular ML platform built to prevent data leakage: verifies train/test splits with row hashes, runs feature selection inside each cross-validation fold, benchmarks six algorithms, and explains predictions with SHAP. Models receive tamper-evident SHA-256/HMAC records and require a second-person approval step before deployment.',
@@ -179,10 +180,24 @@ export const PROJECTS = [
     accent: '#FFD460',
   },
   {
+    id: 'credit-risk-shap',
+    name: 'Credit Risk Assessment using SHAP',
+    eyebrow: 'Explainable ML · Live',
+    shortTag: 'Calibrated XGBoost & TreeSHAP',
+    metrics: ['5-Fold XGBoost', 'TreeSHAP Log-Odds', '0.6952 Decision Cutoff'],
+    description:
+      'End-to-end consumer credit default prediction system pairing a 5-fold sigmoid-calibrated XGBoost classifier with per-fold averaged TreeSHAP feature attributions across 11 borrower and loan inputs, served via FastAPI with an interactive underwriting workbench.',
+    tech: ['Python', 'XGBoost', 'SHAP', 'FastAPI', 'scikit-learn', 'HTML / CSS'],
+    image: creditRiskArt,
+    visit: 'https://credit-risk-assesment-using-shap-0jrz.onrender.com/',
+    github: 'https://github.com/Mangesh19-parate/Credit-Risk-Assesment-using-SHAP',
+    accent: '#8B5CF6',
+  },
+  {
     id: 'intelligent-sql-assistant',
     name: 'Intelligent SQL Assistant',
     eyebrow: 'AI Security · NL-to-SQL',
-    shortTag: 'DETERMINISTIC ACCESS CONTROL',
+    shortTag: 'Deterministic access control',
     metrics: ['6-Table Schema', '900+ Seeded Rows', 'pytest Auth Suite'],
     description:
       'Turns natural-language questions into SQL while ensuring the LLM never decides who can see what. Authorization is enforced in deterministic code, and any query that cannot be verified is blocked. Built over a six-table schema with 900+ seeded rows, with authorization and LLM provider integration verified via pytest.',
@@ -196,7 +211,7 @@ export const PROJECTS = [
     id: 'lekhan',
     name: 'Lekhan: Legal Drafting Platform',
     eyebrow: 'Production · Live',
-    shortTag: 'MARATHI & ENGLISH DOCX ENGINE',
+    shortTag: 'Marathi & English DOCX engine',
     metrics: ['PostgreSQL RLS', 'Two-Step MFA', 'Async Job Queue'],
     description:
       'Built for a legal document practice in Nagpur to replace copied Word deeds and repeated manual transaction entry. Combines structured React/TypeScript forms and FastAPI services on PostgreSQL to generate deeds from versioned Marathi and English DOCX templates, complete with async generation jobs, history, audit trails, row-level security, and two-step MFA.',

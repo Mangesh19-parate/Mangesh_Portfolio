@@ -34,7 +34,7 @@ Built as a responsive single-page React application with a Three.js orthographic
 - **Experience Carousel (`Experience`)**
   - Horizontal drag-to-scroll and arrow/dot-controlled carousel detailing verified roles at **Self-Employed (Lekhan)** and **CodTech IT Solutions**.
 - **Featured Projects & Scalable GitHub Catalog (`Projects`)**
-  - **Featured Carousel**: Showcases **Intelligent ML Studio**, **Intelligent SQL Assistant**, and **Lekhan: Legal Drafting Platform** with `3:4` (`1200×1600`) WebP artwork panels, circular `clip-path` detail overlays (`+`), live links, and repository links.
+  - **Featured Carousel**: Showcases **Intelligent ML Studio**, **Credit Risk Assessment using SHAP**, **Intelligent SQL Assistant**, and **Lekhan: Legal Drafting Platform** with `3:4` (`1200×1600`) WebP artwork panels, circular `clip-path` detail overlays (`+`), live links, and repository links.
   - **All Repositories & Builds**: Combines structured local metadata (`src/data/projectsCatalog.json`, 12 entries) with live updates from the GitHub REST API, supporting keyword search, category/language pills (`All`, `Live Apps`, and detected languages), `Show All` / `Show Fewer` pagination, and an `EXCLUDED_REPOS` filter.
 - **Skills, Credentials & Education (`SkillsAndEducation`)**
   - Categorized skill pills (`ML / Data`, `NLP / LLM`, `Backend / UI`, `Tools`) with hover context tooltips, verified highlight cards, and expandable Education & Certification cards (**Priyadarshini College of Engineering, Nagpur** and **Oracle Cloud Infrastructure 2025 Certified Data Science Professional**).
@@ -95,6 +95,7 @@ Mangesh_Portfolio/
     │   ├── mangesh-portrait.png      # Transparent portrait cutout (800x800 RGBA)
     │   └── projects/
     │       ├── ml-studio.webp        # 3:4 artwork (1200x1600) for Intelligent ML Studio
+    │       ├── credit-risk-shap.webp # 3:4 artwork (1200x1600) for Credit Risk Assessment using SHAP
     │       ├── sql-assistant.webp    # 3:4 artwork (1200x1600) for Intelligent SQL Assistant
     │       └── lekhan.webp           # 3:4 artwork (1200x1600) for Lekhan
     ├── styles/
@@ -105,7 +106,7 @@ Mangesh_Portfolio/
         ├── Hero.jsx                  # Typing greeting, bio, CTAs, live build switcher
         ├── About.jsx                 # 3D tilt glass card, portrait, interactive keyword popovers
         ├── Experience.jsx            # Drag/arrow experience carousel
-        ├── Projects.jsx              # Featured 3-card carousel + searchable GitHub-synced catalog
+        ├── Projects.jsx              # Featured 4-card carousel + searchable GitHub-synced catalog
         ├── SkillsAndEducation.jsx    # Skill pills with tooltips, highlights, expandable education cards
         ├── Contact.jsx               # Direct contact cards, sticky-note form, CTA bar with copy toast
         ├── Footer.jsx                # Footer attribution & location
@@ -205,3 +206,4 @@ npm run preview
 - Location: Nagpur, Maharashtra, India
 - GitHub: [github.com/Mangesh19-parate](https://github.com/Mangesh19-parate)
 - LinkedIn: [linkedin.com/in/mangesh-parate-43310827b](https://www.linkedin.com/in/mangesh-parate-43310827b/)
+

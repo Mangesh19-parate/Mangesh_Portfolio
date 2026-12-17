@@ -1725,9 +1725,9 @@ body.light {
 .proj-visual-box {
   aspect-ratio: 3 / 4;
   background: #090b12;
-  border: 1px solid #ffffff24;
-  border-radius: 14px;
-  box-shadow: 0 14px 34px #00000066;
+  border: 1px solid #ffffff1a;
+  border-radius: 12px;
+  box-shadow: 0 12px 28px #00000059;
   flex-shrink: 0;
   height: 328px;
   overflow: hidden;
@@ -1750,11 +1750,11 @@ body.light {
 .proj-arch-tag {
   color: var(--proj-accent, var(--accent-primary));
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   margin-bottom: 12px;
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 .proj-metrics-row {
@@ -1796,11 +1796,10 @@ body.light {
 .proj-eyebrow {
   color: var(--accent-primary);
   display: block;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   margin-bottom: 6px;
-  text-transform: uppercase;
 }
 
 .proj-name {
@@ -1852,7 +1851,7 @@ body.light {
   height: 42px;
   justify-content: center;
   text-decoration: none;
-  transition: all 0.2s ease;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
   width: 42px;
 }
 
@@ -2003,11 +2002,10 @@ body.light {
 .catalog-eyebrow {
   color: var(--accent-primary);
   display: block;
-  font-size: 10.5px;
-  font-weight: 800;
-  letter-spacing: 0.14em;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   margin-bottom: 4px;
-  text-transform: uppercase;
 }
 
 .catalog-title {
@@ -2132,12 +2130,12 @@ body.light {
 .catalog-card {
   background: linear-gradient(160deg, #14141e, #0d0d13);
   border: 1px solid #ffffff16;
-  border-radius: 18px;
+  border-radius: 16px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 18px;
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  gap: 12px;
+  padding: 20px;
+  transition: border-color 0.2s ease;
 }
 
 [data-theme='light'] .catalog-card {
@@ -2147,7 +2145,6 @@ body.light {
 
 .catalog-card:hover {
   border-color: color-mix(in srgb, var(--accent-primary) 45%, transparent);
-  transform: translateY(-3px);
 }
 
 .catalog-card-top {
